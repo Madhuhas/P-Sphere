@@ -47,7 +47,7 @@ dependencies {
     onnxRuntime("com.microsoft.onnxruntime:onnxruntime:1.20.0")
     implementation("com.psphere:psphere-shared")
     implementation(compose.desktop.currentOs)
-    implementation("org.jetbrains.compose.material3:material3:1.9.0")
+    implementation("org.jetbrains.compose.material3:material3:1.13.0")
     // Pinned upstream at 1.7.3 (no newer release); still works with Compose 1.12.
     implementation("org.jetbrains.compose.material:material-icons-extended:1.7.3")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-swing:1.11.0")
